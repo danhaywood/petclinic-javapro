@@ -147,6 +147,10 @@ public class PetOwner implements Comparable<PetOwner> {
     @Column(length = 64, nullable = true, name = "what3words")
     @Getter @Setter
     private String what3words;
+    @MemberSupport
+    public boolean hideWhat3words() {
+        return (getEmailAddress() != null);
+    }
 
     @MemberSupport public String validateWhat3words(String proposed) {
         return proposed == null || proposed.startsWith("///")
