@@ -121,7 +121,7 @@ public class PetOwner implements Comparable<PetOwner> {
     }
 
     @Name
-    @PropertyLayout
+    @PropertyLayout(hidden = Where.ALL_TABLES)
     @Column(length = Name.MAX_LEN, nullable = false, name = "name")
     @Getter @Setter @ToString.Include
     private String name;

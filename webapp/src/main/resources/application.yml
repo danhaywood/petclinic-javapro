@@ -76,8 +76,8 @@ causeway:
         show-chooser: true
         show-drop-down-on-footer: true
 
-      max-title-length-in-standalone-tables: 0
-      max-title-length-in-parented-tables: 0
+      max-title-length-in-standalone-tables: 40
+      max-title-length-in-parented-tables: 40
 
       themes:
         show-chooser: true

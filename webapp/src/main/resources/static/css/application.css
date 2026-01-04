@@ -6,3 +6,10 @@ body > nav > div > a > img {
 td.fc-day a.fc-daygrid-event {
     cursor: pointer;
 }
+
+
+.collectionContentsAsAjaxTablePanel table.contents thead .title-column,
+.collectionContentsAsAjaxTablePanel table.contents tbody .title-column {
+    text-align: left;
+    width: auto;
+}
