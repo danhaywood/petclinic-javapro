@@ -48,6 +48,7 @@ public class PetOwners {
 
 
     @Action(semantics = SemanticsOf.NON_IDEMPOTENT)
+    @ActionLayout(promptStyle = PromptStyle.DIALOG_MODAL)
     public PetOwner create(
             @Name final String name,
             @Parameter(maxLength = 40, optionality = Optionality.OPTIONAL)
