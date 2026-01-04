@@ -172,6 +172,13 @@ public class PetOwner implements Comparable<PetOwner> {
         return this;
     }
     @MemberSupport
+    public String disableAddPet() {
+        final int maxPets = 3;
+        return getPets().size() >= maxPets
+                ? "This owner already has the maximum number of pets (" + maxPets + ")"
+                : null;
+    }
+    @MemberSupport
     public String validate0AddPet(final String name) {
         if (getPets().stream().anyMatch(x -> Objects.equals(x.getName(), name))) {
             return "This owner already has a pet called '" + name + "'";
