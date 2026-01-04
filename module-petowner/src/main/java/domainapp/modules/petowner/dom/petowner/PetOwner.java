@@ -172,6 +172,11 @@ public class PetOwner implements Comparable<PetOwner> {
         return this;
     }
     @MemberSupport
+    public boolean hideAddPet() {
+        final int maxPets = 3;
+        return getPets().size() >= maxPets;
+    }
+    @MemberSupport
     public String disableAddPet() {
         final int maxPets = 3;
         return getPets().size() >= maxPets
