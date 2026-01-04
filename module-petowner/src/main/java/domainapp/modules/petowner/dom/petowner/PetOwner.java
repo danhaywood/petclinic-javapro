@@ -229,7 +229,8 @@ public class PetOwner implements Comparable<PetOwner> {
 
     @Action(semantics = IDEMPOTENT)
     @ActionLayout(
-            describedAs = "Updates the name of this object, certain characters (" + Name.PROHIBITED_CHARACTERS + ") are not allowed.")
+            describedAs = "Updates the name of this object, certain characters (" + Name.PROHIBITED_CHARACTERS + ") are not allowed.",
+            promptStyle = PromptStyle.DIALOG_SIDEBAR)
     public PetOwner updateName(
             @Name final String name) {
         setName(name);
